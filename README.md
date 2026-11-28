@@ -45,6 +45,24 @@ A single-node **film look** for DaVinci Resolve: hard S-curve contrast, rich sat
 - Windows 10/11, x64
 - To build from source: Visual Studio (C++ desktop workload), CMake 3.15+, and the OpenFX SDK. DaVinci Resolve ships one in `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\OpenFX`.
 
+## Install
+
+Download the release, then copy `FilmOverlook.ofx.bundle` to:
+
+```
+C:\Program Files\Common Files\OFX\Plugins\
+```
+
+(administrator rights required), and restart Resolve. The plugin appears on the Color page under **OpenFX → Film Overlook**.
+
+## Build from source
+
+```bat
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DOFX_SDK_DIR="C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\OpenFX"
+cmake --build build --config Release
+```
+
+Use the generator name that matches your Visual Studio (`Visual Studio 18 2026` for VS 2026). The result is `build/FilmOverlook.ofx.bundle`. Run `install.bat` as administrator to install it.
 
 ## Usage tips
 
