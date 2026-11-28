@@ -59,7 +59,7 @@ A single-node **film look** for DaVinci Resolve: hard S-curve contrast, rich sat
 - Windows only (the code is portable OpenFX, but only the Windows build is set up).
 - 32-bit float RGBA only.
 
-## License
+## License 
 
 MIT (see `LICENSE`). The OpenFX Support library is © its authors under the BSD license and is **not** included in this repository.
 
