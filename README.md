@@ -44,24 +44,6 @@ A single-node **film look** for DaVinci Resolve: hard S-curve contrast, rich sat
 - Windows 10/11, x64
 - To build from source: Visual Studio (C++ desktop workload), CMake 3.15+, and the OpenFX SDK. DaVinci Resolve ships one in `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\OpenFX`.
 
-## Install
-
-Download the release, then copy `FilmOverlook.ofx.bundle` to:
-
-```
-C:\Program Files\Common Files\OFX\Plugins\
-```
-
-(administrator rights required), and restart Resolve. The plugin appears on the Color page under **OpenFX → Film Overlook**.
-
-## Build from source
-
-```bat
-cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DOFX_SDK_DIR="C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\OpenFX"
-cmake --build build --config Release
-```
-
-Use the generator name that matches your Visual Studio (`Visual Studio 18 2026` for VS 2026). The result is `build/FilmOverlook.ofx.bundle`. Run `install.bat` as administrator to install it.
 
 ## Usage tips
 
@@ -82,12 +64,3 @@ MIT (see `LICENSE`). The OpenFX Support library is © its authors under the BSD 
 
 ---
 
-## Кратко по-русски
-
-**Film Overlook** — OFX-плагин для DaVinci Resolve Studio, который за одну ноду даёт «киношный» стиль: жёсткий контраст, насыщенные цвета (teal/orange), яркий bloom с halation и крупное цветное плёночное зерно, меняющееся каждый кадр.
-
-**Установка:** скопируй `FilmOverlook.ofx.bundle` в `C:\Program Files\Common Files\OFX\Plugins\` (нужны права администратора) и перезапусти Resolve. Плагин будет на странице Color в OpenFX → Film Overlook.
-
-**Сборка:** см. раздел Build from source. Нужны Visual Studio, CMake и OpenFX SDK из папки Resolve.
-
-**Совет:** ставь плагин последней нодой, после базовой коррекции, в проекте Rec.709.
