@@ -2,8 +2,8 @@
 
 A single-node **film look** for DaVinci Resolve: hard S-curve contrast, rich saturated colors with a teal/orange split, bright bloom with warm halation, and heavy chromatic film grain. Built for that over-contrasted, gritty "edit" aesthetic.
 
-![preview](<img width="1920" height="1080" alt="Timeline 1_01_00_21_02" src="https://github.com/user-attachments/assets/78232adf-b384-4d45-aded-c2e175413032" />
-)
+![preview](<img width="1920" height="1080" alt="Timeline 1_01_00_21_02" src="https://github.com/user-attachments/assets/78232adf-b384-4d45-aded-c2e175413032" />)
+
 <!-- Add your own before/after screenshots to docs/ -->
 
 ## Features
